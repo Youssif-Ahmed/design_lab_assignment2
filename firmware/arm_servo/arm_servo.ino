@@ -1,7 +1,7 @@
 #include <Servo.h>
 
 const int NUM_SERVOS = 4;
-const int PINS[NUM_SERVOS] = {3, 5, 6, 9};   // change to your pins
+const int PINS[NUM_SERVOS] = {3, 5, 6, 9};   
 Servo servos[NUM_SERVOS];
 
 void setup() {
